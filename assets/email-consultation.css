@@ -1,10 +1,16 @@
-.email-consultation{background:#101c2b;color:#e7eef7;--navy:#a8c9ff;--muted:#adbed1}
-.email-consultation header,.email-consultation footer,.email-consultation .page-banner,.email-consultation .booking-form,.email-consultation .estimate-panel,.email-consultation .privacy-consent,.email-consultation .faq-section{background:#172638;color:#e7eef7}
-.email-consultation header{border-bottom:1px solid #33465d}
-.email-consultation .logo img{background:white;border-radius:4px}
-.email-consultation nav{background:#172638}
-.email-consultation input,.email-consultation select,.email-consultation textarea{background:#101c2b;color:#e7eef7;border-color:#425770}
-.email-consultation p,.email-consultation small,.email-consultation .chat-note{color:#adbed1}
-.email-consultation .btn,.email-consultation .navcta{background:#2458a0;color:white}
-.email-consultation .choices label,.email-consultation .booking-check,.email-consultation fieldset{border-color:#425770}
-.email-consultation .privacy-consent strong{color:#e7eef7}
+/* Dark theme for the email consultation page */
+body.email-consultation{color-scheme:dark;--navy:#a9caff;--ink:#e7eef7;--muted:#b0c0d2;--green:#8cbeff;background:#101c2b;color:var(--ink)}
+.email-consultation header,.email-consultation footer,.email-consultation .page-banner,.email-consultation .booking-form,.email-consultation .estimate-panel,.email-consultation .privacy-consent,.email-consultation .faq-section,.email-consultation nav{background:#172638;color:var(--ink);border-color:#354b63}
+.email-consultation .logo img{background:#fff;border-radius:4px}
+.email-consultation .tool-section{background:#101c2b}
+.email-consultation h1,.email-consultation h2,.email-consultation h3,.email-consultation legend,.email-consultation label,.email-consultation summary,.email-consultation .privacy-consent strong,.email-consultation .privacy-consent .check{color:#e7eef7}
+.email-consultation p,.email-consultation small,.email-consultation li,.email-consultation .chat-note,.email-consultation .breadcrumbs{color:#b0c0d2}
+.email-consultation input:not([type=checkbox]):not([type=hidden]),.email-consultation select,.email-consultation textarea{background:#101c2b;color:#e7eef7;border-color:#48617c}
+.email-consultation input::placeholder,.email-consultation textarea::placeholder{color:#91a4bb;opacity:1}
+.email-consultation input[type=checkbox]{accent-color:#80b5ff}
+.email-consultation .choices label,.email-consultation .booking-check,.email-consultation fieldset,.email-consultation .faq details,.email-consultation .booking-form{border-color:#354b63}
+.email-consultation .btn,.email-consultation .navcta{background:#2458a0;color:#fff}
+.email-consultation a:not(.btn):not(.navcta):not(.logo){color:#a9caff}
+.email-consultation :focus-visible{outline:2px solid #8cbeff;outline-offset:3px}
+.email-consultation .form-status.success{background:#163c32;color:#b5efd2}
+@media(max-width:950px){.email-consultation nav.is-open a{border-color:#354b63}}
