@@ -1,0 +1,10 @@
+.email-consultation{background:#101c2b;color:#e7eef7;--navy:#a8c9ff;--muted:#adbed1}
+.email-consultation header,.email-consultation footer,.email-consultation .page-banner,.email-consultation .booking-form,.email-consultation .estimate-panel,.email-consultation .privacy-consent,.email-consultation .faq-section{background:#172638;color:#e7eef7}
+.email-consultation header{border-bottom:1px solid #33465d}
+.email-consultation .logo img{background:white;border-radius:4px}
+.email-consultation nav{background:#172638}
+.email-consultation input,.email-consultation select,.email-consultation textarea{background:#101c2b;color:#e7eef7;border-color:#425770}
+.email-consultation p,.email-consultation small,.email-consultation .chat-note{color:#adbed1}
+.email-consultation .btn,.email-consultation .navcta{background:#2458a0;color:white}
+.email-consultation .choices label,.email-consultation .booking-check,.email-consultation fieldset{border-color:#425770}
+.email-consultation .privacy-consent strong{color:#e7eef7}
